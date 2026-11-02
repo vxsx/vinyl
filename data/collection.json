@@ -208,8 +208,8 @@
   },
   {
     "id": 7039803,
-    "slug": "antonio-vivaldi-concerti-con-titoli",
-    "title": "Concerti Con Titoli",
+    "slug": "antonio-vivaldi-concerti-per-violino",
+    "title": "Concerti Per Violino",
     "artist": "Antonio Vivaldi - I Musici",
     "primaryArtist": "Antonio Vivaldi",
     "artistSort": "Antonio Vivaldi - I Musici",
@@ -10767,8 +10767,8 @@
     "catno": "101007",
     "country": "Europe",
     "pressedYear": 2017,
-    "originalYear": null,
-    "isOriginalPressing": false,
+    "originalYear": 2017,
+    "isOriginalPressing": true,
     "decade": "1950s",
     "recordedDecade": "1950s",
     "formatDescriptions": [
