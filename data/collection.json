@@ -10750,6 +10750,250 @@
     "dateAdded": "2026-07-29T02:38:57-07:00"
   },
   {
+    "id": 38806026,
+    "slug": "my-chemical-romance-the-black-parade",
+    "title": "The Black Parade",
+    "artist": "My Chemical Romance",
+    "primaryArtist": "My Chemical Romance",
+    "artistSort": "My Chemical Romance",
+    "coverFile": "38806026.jpg",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Emo"
+    ],
+    "label": "Reprise Records",
+    "catno": "093624816249",
+    "country": "USA & Canada",
+    "pressedYear": 2026,
+    "originalYear": 2006,
+    "isOriginalPressing": false,
+    "decade": "2000s",
+    "recordedDecade": null,
+    "formatDescriptions": [
+      "LP",
+      "Album",
+      "Reissue"
+    ],
+    "isPlainLP": true,
+    "tracklist": [
+      {
+        "position": "A1",
+        "title": "The End",
+        "duration": "1:52"
+      },
+      {
+        "position": "A2",
+        "title": "Dead!",
+        "duration": "3:15"
+      },
+      {
+        "position": "A3",
+        "title": "This Is How I Disappear",
+        "duration": "3:59"
+      },
+      {
+        "position": "A4",
+        "title": "The Sharpest Lives",
+        "duration": "3:20"
+      },
+      {
+        "position": "A5",
+        "title": "Welcome To The Black Parade",
+        "duration": "5:11"
+      },
+      {
+        "position": "B1",
+        "title": "I Don't Love You",
+        "duration": "3:58"
+      },
+      {
+        "position": "B2",
+        "title": "House Of Wolves",
+        "duration": "3:04"
+      },
+      {
+        "position": "B3",
+        "title": "Cancer",
+        "duration": "2:22"
+      },
+      {
+        "position": "B4",
+        "title": "Mama",
+        "duration": "4:39"
+      },
+      {
+        "position": "C1",
+        "title": "Sleep",
+        "duration": "4:43"
+      },
+      {
+        "position": "C2",
+        "title": "Teenagers",
+        "duration": "2:41"
+      },
+      {
+        "position": "C3",
+        "title": "Disenchanted",
+        "duration": "4:55"
+      },
+      {
+        "position": "C4",
+        "title": "Famous Last Words",
+        "duration": "4:59"
+      },
+      {
+        "position": "C5",
+        "title": "Blood (A Brief Intermission)",
+        "duration": "2:54"
+      },
+      {
+        "position": "D1",
+        "title": "Heaven Help Us",
+        "duration": "2:56"
+      },
+      {
+        "position": "D2",
+        "title": "Kill All Your Friends",
+        "duration": "4:29"
+      },
+      {
+        "position": "D3",
+        "title": "My Way Home Is Through You",
+        "duration": "2:58"
+      },
+      {
+        "position": "D4",
+        "title": "Dead! (Live)",
+        "duration": "3:52"
+      },
+      {
+        "position": "D5",
+        "title": "The Sharpest Lives (Live)",
+        "duration": "3:28"
+      },
+      {
+        "position": "D6",
+        "title": "Someone Out There Loves You (Live)",
+        "duration": "3:29"
+      }
+    ],
+    "sides": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "credits": [],
+    "identifiers": [
+      {
+        "type": "Barcode",
+        "description": "Sticker",
+        "value": "093624816249"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side A",
+        "value": "093624816249 A Re-1 Trutone NY Carl 7-26 322789E1 02676916 2670020"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side B",
+        "value": "093624816249 B Trutone NY Carl 7-26 322789E2 02667347 2663061"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side C",
+        "value": "093624816249 C Trutone NY Carl 7-26 322789E3 02664926 2653811"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side D",
+        "value": "093624816249 D Trutone NY Carl 7-26 322789E4 02664041 2653816"
+      }
+    ],
+    "notes": "20th Anniversary Deluxe Edition. Includes six bonus tracks: three rare B-sides and three live recordings from The Black Parade World Tour (2007), previously unreleased on physical formats.\nPressed on Baby Pink vinyl. Gatefold sleeve with removable O-card, new art insert and two printed inner sleeves.\nHype sticker on shrink-wrap identifies this as a limited edition for independent retailers.",
+    "images": [
+      {
+        "file": "38806026-1.jpg",
+        "width": 600,
+        "height": 598
+      },
+      {
+        "file": "38806026-2.jpg",
+        "width": 600,
+        "height": 594
+      },
+      {
+        "file": "38806026-3.jpg",
+        "width": 600,
+        "height": 294
+      },
+      {
+        "file": "38806026-4.jpg",
+        "width": 600,
+        "height": 289
+      },
+      {
+        "file": "38806026-5.jpg",
+        "width": 600,
+        "height": 585
+      },
+      {
+        "file": "38806026-6.jpg",
+        "width": 600,
+        "height": 594
+      },
+      {
+        "file": "38806026-7.jpg",
+        "width": 600,
+        "height": 591
+      },
+      {
+        "file": "38806026-8.jpg",
+        "width": 600,
+        "height": 585
+      },
+      {
+        "file": "38806026-9.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "38806026-10.jpg",
+        "width": 597,
+        "height": 600
+      },
+      {
+        "file": "38806026-11.jpg",
+        "width": 600,
+        "height": 596
+      },
+      {
+        "file": "38806026-12.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "38806026-13.jpg",
+        "width": 600,
+        "height": 588
+      },
+      {
+        "file": "38806026-14.jpg",
+        "width": 590,
+        "height": 600
+      },
+      {
+        "file": "38806026-15.jpg",
+        "width": 301,
+        "height": 600
+      }
+    ],
+    "dateAdded": "2026-11-12T02:53:29-08:00"
+  },
+  {
     "id": 10829082,
     "slug": "nina-simone-the-hits",
     "title": "The Hits",
