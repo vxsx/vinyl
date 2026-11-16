@@ -3179,6 +3179,1184 @@
     "dateAdded": "2026-09-03T09:18:46-07:00"
   },
   {
+    "id": 22481087,
+    "slug": "ghost-impera",
+    "title": "Impera",
+    "artist": "Ghost",
+    "primaryArtist": "Ghost",
+    "artistSort": "Ghost (32)",
+    "coverFile": "22481087.jpg",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Doom Metal",
+      "Heavy Metal",
+      "Psychedelic Rock",
+      "Hard Rock",
+      "Progressive Metal"
+    ],
+    "label": "Loma Vista",
+    "catno": "LVR02408",
+    "country": "US",
+    "pressedYear": 2022,
+    "originalYear": 2022,
+    "isOriginalPressing": true,
+    "decade": "2020s",
+    "recordedDecade": null,
+    "formatDescriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+    ],
+    "isPlainLP": true,
+    "tracklist": [
+      {
+        "position": "A1",
+        "title": "Imperium",
+        "duration": null
+      },
+      {
+        "position": "A2",
+        "title": "Kaisarion",
+        "duration": null
+      },
+      {
+        "position": "A3",
+        "title": "Spillways",
+        "duration": null
+      },
+      {
+        "position": "A4",
+        "title": "Call Me Little Sunshine",
+        "duration": null
+      },
+      {
+        "position": "A5",
+        "title": "Hunter's Moon",
+        "duration": null
+      },
+      {
+        "position": "A6",
+        "title": "Watcher In The Sky",
+        "duration": null
+      },
+      {
+        "position": "B1",
+        "title": "Dominion",
+        "duration": null
+      },
+      {
+        "position": "B2",
+        "title": "Twenties",
+        "duration": null
+      },
+      {
+        "position": "B3",
+        "title": "Darkness At The Heart Of My Love",
+        "duration": null
+      },
+      {
+        "position": "B4",
+        "title": "Griftwood",
+        "duration": null
+      },
+      {
+        "position": "B5",
+        "title": "Bite Of Passage",
+        "duration": null
+      },
+      {
+        "position": "B6",
+        "title": "Respite On The Spitalfields",
+        "duration": null
+      }
+    ],
+    "sides": [
+      "A",
+      "B"
+    ],
+    "credits": [
+      {
+        "role": "Engineer",
+        "name": "Martin Eriksson Sandmark"
+      },
+      {
+        "role": "Engineer",
+        "name": "Stefan Boman"
+      },
+      {
+        "role": "Lacquer Cut By",
+        "name": "Joe Nino-Hernes"
+      },
+      {
+        "role": "Mastered By",
+        "name": "Ted Jensen"
+      },
+      {
+        "role": "Mixed By",
+        "name": "Andy Wallace"
+      },
+      {
+        "role": "Performer",
+        "name": "Group Of Nameless Ghouls"
+      },
+      {
+        "role": "Performer",
+        "name": "Papa Emeritus IV"
+      },
+      {
+        "role": "Producer",
+        "name": "Klas Åhlund"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "Barcode",
+        "description": "Text",
+        "value": "8 88072 40723 7"
+      },
+      {
+        "type": "Barcode",
+        "description": "Scanned",
+        "value": "888072407237"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side A runout, variant 1",
+        "value": "MRP3578/LVR02048-A #20 LVR02408-A (1) 236172E1  1107115 JN-H STERLING"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side B runout, variant 1",
+        "value": "MRP3578/LVR02048-B #18 LVR02408-B (1) 236172E2  1166754 JN-H STERLING"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side A runout, variant 2",
+        "value": "MRP3578/LVR02048-A #25 LVR02408-A (1) 236172E1 1107115 JN-H STERLING"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side B runout, variant 2",
+        "value": "MRP3578/LVR02048-B LVR02408-B (1) #68 236172E2 1305034 JN-H STERLING"
+      }
+    ],
+    "notes": "Non-gatefold, round hype sticker.\nSingle sleeve cover, includes a 28-page book with illustrations, lyrics and credits.",
+    "images": [
+      {
+        "file": "22481087-1.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-2.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-3.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-4.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-5.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-6.jpg",
+        "width": 600,
+        "height": 262
+      },
+      {
+        "file": "22481087-7.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-8.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-9.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-10.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-11.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-12.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-13.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-14.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-15.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-16.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-17.jpg",
+        "width": 600,
+        "height": 300
+      },
+      {
+        "file": "22481087-18.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-19.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-20.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-21.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-22.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-23.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-24.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "22481087-25.jpg",
+        "width": 600,
+        "height": 600
+      }
+    ],
+    "dateAdded": "2026-11-14T03:32:42-08:00"
+  },
+  {
+    "id": 12073222,
+    "slug": "ghost-prequelle",
+    "title": "Prequelle",
+    "artist": "Ghost",
+    "primaryArtist": "Ghost",
+    "artistSort": "Ghost (32)",
+    "coverFile": "12073222.jpg",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Gothic Metal",
+      "Hard Rock"
+    ],
+    "label": "Reaktor Recordings",
+    "catno": "060256762728",
+    "country": "Scandinavia",
+    "pressedYear": 2018,
+    "originalYear": 2018,
+    "isOriginalPressing": true,
+    "decade": "2010s",
+    "recordedDecade": null,
+    "formatDescriptions": [
+      "LP",
+      "Album"
+    ],
+    "isPlainLP": true,
+    "tracklist": [
+      {
+        "position": "A1",
+        "title": "Ashes",
+        "duration": null
+      },
+      {
+        "position": "A2",
+        "title": "Rats",
+        "duration": null
+      },
+      {
+        "position": "A3",
+        "title": "Faith",
+        "duration": null
+      },
+      {
+        "position": "A4",
+        "title": "See The Light",
+        "duration": null
+      },
+      {
+        "position": "A5",
+        "title": "Miasma",
+        "duration": null
+      },
+      {
+        "position": "B1",
+        "title": "Dance Macabre",
+        "duration": null
+      },
+      {
+        "position": "B2",
+        "title": "Pro Memoria",
+        "duration": null
+      },
+      {
+        "position": "B3",
+        "title": "Witch Image",
+        "duration": null
+      },
+      {
+        "position": "B4",
+        "title": "Helvetesfönster",
+        "duration": null
+      },
+      {
+        "position": "B5",
+        "title": "Life Eternal",
+        "duration": null
+      },
+      {
+        "position": "C",
+        "title": "It's A Sin",
+        "duration": null
+      },
+      {
+        "position": "D",
+        "title": "Avalanche",
+        "duration": null
+      }
+    ],
+    "sides": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "credits": [
+      {
+        "role": "A&R [Scandinavia]",
+        "name": "Nicholas Johansson"
+      },
+      {
+        "role": "A&R [Worldwide]",
+        "name": "Ryan Whalley"
+      },
+      {
+        "role": "A&R [Worldwide]",
+        "name": "Tom Whalley"
+      },
+      {
+        "role": "Acoustic Guitar",
+        "name": "Mikael Åkerfeldt"
+      },
+      {
+        "role": "Artwork [Sleeve]",
+        "name": "Zbigniew Bielak"
+      },
+      {
+        "role": "Booking [International]",
+        "name": "John Jackson (18)"
+      },
+      {
+        "role": "Booking [North America]",
+        "name": "Nick Storch"
+      },
+      {
+        "role": "Choir, Vocals",
+        "name": "Christopher May"
+      },
+      {
+        "role": "Choir, Vocals",
+        "name": "Deryn Edwards"
+      },
+      {
+        "role": "Choir, Vocals",
+        "name": "Vincent Pontare"
+      },
+      {
+        "role": "Costume Designer",
+        "name": "Bea Åkerlund"
+      },
+      {
+        "role": "Costume Designer",
+        "name": "Henry Duarte"
+      },
+      {
+        "role": "Drums",
+        "name": "Ludvig Kennberg"
+      },
+      {
+        "role": "Effects [Special Effects]",
+        "name": "Jerry Constantine"
+      },
+      {
+        "role": "Engineer [Assistant]",
+        "name": "Greg Eliason"
+      },
+      {
+        "role": "Engineer [Mixing]",
+        "name": "Clif Norrell"
+      },
+      {
+        "role": "Management",
+        "name": "Kristen Mulderig"
+      },
+      {
+        "role": "Management",
+        "name": "Rick Sales"
+      },
+      {
+        "role": "Mastered By",
+        "name": "Joe LaPorta"
+      },
+      {
+        "role": "Mixed By",
+        "name": "Andy Wallace"
+      },
+      {
+        "role": "Orchestrated By [Cordination], Tracking By",
+        "name": "Davide Rossi"
+      },
+      {
+        "role": "Percussion, Drum Programming",
+        "name": "Tom Dalgety"
+      },
+      {
+        "role": "Performer",
+        "name": "Ghost (32)"
+      },
+      {
+        "role": "Performer",
+        "name": "Group Of Nameless Ghouls"
+      },
+      {
+        "role": "Photography, Design",
+        "name": "Mikael P. Eriksson"
+      },
+      {
+        "role": "Piano, Keyboards",
+        "name": "Salem Al Fakir"
+      },
+      {
+        "role": "Producer, Recorded By",
+        "name": "Tom Dalgety"
+      },
+      {
+        "role": "Saxophone",
+        "name": "Gavin Fitzjohn"
+      },
+      {
+        "role": "Synthesizer",
+        "name": "Steve Moore (3)"
+      },
+      {
+        "role": "Vocals",
+        "name": "Minou Forge"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "Barcode",
+        "description": "Text",
+        "value": "6 02567 62728 9"
+      },
+      {
+        "type": "Barcode",
+        "description": "Scanned",
+        "value": "602567627289"
+      },
+      {
+        "type": "Label Code",
+        "description": null,
+        "value": "LC 01846"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "On label 12\", Part of Package",
+        "value": "060256762726"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Runout Side A, Stamped",
+        "value": "00602567570073_A_SIDE  173166E1/A"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Runout Side B, Stamped",
+        "value": "00602567570073_B_SIDE  173166E2/A"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "On label 10\", Part of Package",
+        "value": "060256762729"
+      },
+      {
+        "type": "Rights Society",
+        "description": "10\"",
+        "value": "BIEM/SDRM"
+      }
+    ],
+    "notes": "Special Deluxe vinyl edition including a 2 track 10\" hosted in a gatefold sleeve. This Swedish/Scandinavian edition is pressed on clear vinyl.\nLimited Edition 3000 copies.\nHype sticker on shrink wrap.\nPrinted inner sleeve with lyrics and photo.\n\nMade in the EU.",
+    "images": [
+      {
+        "file": "12073222-1.jpg",
+        "width": 600,
+        "height": 294
+      },
+      {
+        "file": "12073222-2.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-3.jpg",
+        "width": 600,
+        "height": 598
+      },
+      {
+        "file": "12073222-4.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-5.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-6.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-7.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-8.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-9.jpg",
+        "width": 600,
+        "height": 598
+      },
+      {
+        "file": "12073222-10.jpg",
+        "width": 600,
+        "height": 598
+      },
+      {
+        "file": "12073222-11.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-12.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-13.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-14.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "12073222-15.jpg",
+        "width": 599,
+        "height": 600
+      }
+    ],
+    "dateAdded": "2026-11-14T03:33:15-08:00"
+  },
+  {
+    "id": 33816774,
+    "slug": "ghost-skeleta",
+    "title": "Skeletá",
+    "artist": "Ghost",
+    "primaryArtist": "Ghost",
+    "artistSort": "Ghost (32)",
+    "coverFile": "33816774.jpg",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Hard Rock",
+      "Pop Rock"
+    ],
+    "label": "Universal Music",
+    "catno": "00602475844525",
+    "country": "Europe",
+    "pressedYear": 2025,
+    "originalYear": 2025,
+    "isOriginalPressing": true,
+    "decade": "2020s",
+    "recordedDecade": null,
+    "formatDescriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+    ],
+    "isPlainLP": true,
+    "tracklist": [
+      {
+        "position": "A1",
+        "title": "Peacefield",
+        "duration": null
+      },
+      {
+        "position": "A2",
+        "title": "Lachryma",
+        "duration": null
+      },
+      {
+        "position": "A3",
+        "title": "Satanized",
+        "duration": null
+      },
+      {
+        "position": "A4",
+        "title": "Guiding Lights",
+        "duration": null
+      },
+      {
+        "position": "A5",
+        "title": "De Profundis Borealis",
+        "duration": null
+      },
+      {
+        "position": "B1",
+        "title": "Cenotaph",
+        "duration": null
+      },
+      {
+        "position": "B2",
+        "title": "Missilia Amori",
+        "duration": null
+      },
+      {
+        "position": "B3",
+        "title": "Marks Of The Evil One",
+        "duration": null
+      },
+      {
+        "position": "B4",
+        "title": "Umbra",
+        "duration": null
+      },
+      {
+        "position": "B5",
+        "title": "Excelsis",
+        "duration": null
+      }
+    ],
+    "sides": [
+      "A",
+      "B"
+    ],
+    "credits": [
+      {
+        "role": "A&R [Scandinavia, Universal Music Sweden]",
+        "name": "Nicholas Johansson"
+      },
+      {
+        "role": "A&R [Worldwide Excl. Scandinavia, Loma Vista Recordings]",
+        "name": "Ryan Whalley"
+      },
+      {
+        "role": "A&R [Worldwide Excl. Scandinavia, Loma Vista Recordings]",
+        "name": "Tom Whalley"
+      },
+      {
+        "role": "Booking [North America, IAG]",
+        "name": "Nick Storch"
+      },
+      {
+        "role": "Booking [Worldwide Excl. North America, KZ Agency]",
+        "name": "John Jackson (18)"
+      },
+      {
+        "role": "Co-producer",
+        "name": "Max Grahn"
+      },
+      {
+        "role": "Co-producer",
+        "name": "Salem Al Fakir"
+      },
+      {
+        "role": "Co-producer",
+        "name": "Vincent Pontare"
+      },
+      {
+        "role": "Engineer [Recording]",
+        "name": "Calle London Gustavsson"
+      },
+      {
+        "role": "Engineer [Recording]",
+        "name": "Mark Rankin"
+      },
+      {
+        "role": "Engineer [Recording]",
+        "name": "Martin Eriksson Sandmark"
+      },
+      {
+        "role": "Engineer [Recording]",
+        "name": "Max Grahn"
+      },
+      {
+        "role": "Engineer [Recording]",
+        "name": "Niclas Lindström"
+      },
+      {
+        "role": "Engineer [Recording]",
+        "name": "Vincent Pontare"
+      },
+      {
+        "role": "Engineer [Recording]",
+        "name": "Wille Enblad"
+      },
+      {
+        "role": "Instrumentation By [Additional], Producer [Additional Production]",
+        "name": "Martin Eriksson Sandmark"
+      },
+      {
+        "role": "Instrumentation By [Additional], Producer [Additional Production]",
+        "name": "Max Grahn"
+      },
+      {
+        "role": "Instrumentation By [Additional], Producer [Additional Production]",
+        "name": "Vincent Pontare"
+      },
+      {
+        "role": "Lacquer Cut By",
+        "name": "Joe Nino-Hernes"
+      },
+      {
+        "role": "Lead Guitar",
+        "name": "Fredrik Åkesson"
+      },
+      {
+        "role": "Legal [Accounting C.C. Young & Co.]",
+        "name": "Colin Young (2)"
+      },
+      {
+        "role": "Legal [Accounting C.C. Young & Co.]",
+        "name": "Åsa Sandberg"
+      },
+      {
+        "role": "Legal [Affairs]",
+        "name": "Sissi Hagald"
+      },
+      {
+        "role": "Management [The R.S.E. Group]",
+        "name": "Jen Jacobs Anderson"
+      },
+      {
+        "role": "Management [The R.S.E. Group]",
+        "name": "Kristen Mulderig"
+      },
+      {
+        "role": "Management [The R.S.E. Group]",
+        "name": "Rick Sales"
+      },
+      {
+        "role": "Mastered By",
+        "name": "Ted Jensen"
+      },
+      {
+        "role": "Merchandising",
+        "name": "Global Merchandise"
+      },
+      {
+        "role": "Mixed By",
+        "name": "Andy Wallace"
+      },
+      {
+        "role": "Mixed By",
+        "name": "Dan Malsch"
+      },
+      {
+        "role": "Mixed By [Assistant Engineer]",
+        "name": "Basma Jabbar"
+      },
+      {
+        "role": "Performer",
+        "name": "Group Of Nameless Ghouls"
+      },
+      {
+        "role": "Performer",
+        "name": "Papa V Perpetua"
+      },
+      {
+        "role": "Producer",
+        "name": "Gene Walker (2)"
+      },
+      {
+        "role": "Written-By",
+        "name": "A Ghoul Writer"
+      },
+      {
+        "role": "Written-By",
+        "name": "Max Grahn"
+      },
+      {
+        "role": "Written-By",
+        "name": "Salem Al Fakir"
+      },
+      {
+        "role": "Written-By",
+        "name": "Vincent Pontare"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "Barcode",
+        "description": "Printed on sticker",
+        "value": "602475844525"
+      },
+      {
+        "type": "Label Code",
+        "description": null,
+        "value": "LC 01846"
+      },
+      {
+        "type": "Rights Society",
+        "description": "On labels",
+        "value": "BIEM/SDRM"
+      },
+      {
+        "type": "Rights Society",
+        "description": "Publishing",
+        "value": "ASCAP"
+      },
+      {
+        "type": "Rights Society",
+        "description": "Publishing",
+        "value": "STIM"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Runout side A",
+        "value": "00602475844525-A 296567E1 02199360 2198136"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Runout side B",
+        "value": "00602475844525-B 296567E2 02156898 2151231 LVR04688-RE1-B (2) 00602475844525 JN-H STERLING"
+      }
+    ],
+    "notes": "Backside sleeve:\n℗ 2025 Universal Music AB / Spindel Records. © 2025 Universal Music AB / Spindel Records.\n\nComes with a transparent plastic disc of Papa V (on the back of the LP under the plastic wrap). Printed inner sleeve with photo, lyrics and credits.\n\n“Made in the EU” on backside sleeve, inner sleeve and labels.\n\nRunouts are stamped except for “ LVR04688-RE1-B (2) 00602475844525 JN-H” on side B which is etched.\n\nEtched “JN-H” together with a stamped “STERLING” shows it was lacquer cut at [l264060] by [a6012918].",
+    "images": [
+      {
+        "file": "33816774-1.jpg",
+        "width": 596,
+        "height": 600
+      },
+      {
+        "file": "33816774-2.jpg",
+        "width": 581,
+        "height": 600
+      },
+      {
+        "file": "33816774-3.jpg",
+        "width": 600,
+        "height": 599
+      },
+      {
+        "file": "33816774-4.jpg",
+        "width": 600,
+        "height": 599
+      },
+      {
+        "file": "33816774-5.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "33816774-6.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "33816774-7.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "33816774-8.jpg",
+        "width": 600,
+        "height": 129
+      }
+    ],
+    "dateAdded": "2026-11-14T03:33:50-08:00"
+  },
+  {
+    "id": 7380603,
+    "slug": "ghost-meliora",
+    "title": "Meliora",
+    "artist": "Ghost",
+    "primaryArtist": "Ghost",
+    "artistSort": "Ghost (32)",
+    "coverFile": "7380603.jpg",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Hard Rock",
+      "Heavy Metal"
+    ],
+    "label": "Universal Music",
+    "catno": "060254733056",
+    "country": "Scandinavia",
+    "pressedYear": 2015,
+    "originalYear": 2015,
+    "isOriginalPressing": true,
+    "decade": "2010s",
+    "recordedDecade": null,
+    "formatDescriptions": [
+      "LP",
+      "Album",
+      "Limited Edition"
+    ],
+    "isPlainLP": true,
+    "tracklist": [
+      {
+        "position": "A1",
+        "title": "Spirit",
+        "duration": "5:15"
+      },
+      {
+        "position": "A2",
+        "title": "From The Pinnacle To The Pit",
+        "duration": "4:03"
+      },
+      {
+        "position": "A3",
+        "title": "Cirice",
+        "duration": "6:02"
+      },
+      {
+        "position": "A4",
+        "title": "Spöksonat",
+        "duration": "0:56"
+      },
+      {
+        "position": "A5",
+        "title": "He Is",
+        "duration": "4:13"
+      },
+      {
+        "position": "B1",
+        "title": "Mummy Dust",
+        "duration": "4:07"
+      },
+      {
+        "position": "B2",
+        "title": "Majesty",
+        "duration": "5:24"
+      },
+      {
+        "position": "B3",
+        "title": "Devil Church",
+        "duration": "1:06"
+      },
+      {
+        "position": "B4",
+        "title": "Absolution",
+        "duration": "4:51"
+      },
+      {
+        "position": "B5",
+        "title": "Deus In Absentia",
+        "duration": "5:38"
+      }
+    ],
+    "sides": [
+      "A",
+      "B"
+    ],
+    "credits": [
+      {
+        "role": "A&R [International]",
+        "name": "Ryan Whalley"
+      },
+      {
+        "role": "A&R [International]",
+        "name": "Tom Whalley"
+      },
+      {
+        "role": "A&R [Scandinavia]",
+        "name": "Nicholas Johansson"
+      },
+      {
+        "role": "Booking [International]",
+        "name": "John Jackson (18)"
+      },
+      {
+        "role": "Booking [International]",
+        "name": "K2 (28)"
+      },
+      {
+        "role": "Booking [North America]",
+        "name": "A.G.I."
+      },
+      {
+        "role": "Booking [North America]",
+        "name": "Nick Storch"
+      },
+      {
+        "role": "Drums [Uncredited], Electric Guitar [Uncredited], Bass Guitar [Uncredited], Keyboards [Uncredited]",
+        "name": "Group Of Nameless Ghouls"
+      },
+      {
+        "role": "Engineer",
+        "name": "Adam Kasper"
+      },
+      {
+        "role": "Engineer",
+        "name": "Greg Gordon"
+      },
+      {
+        "role": "Management",
+        "name": "Kristen Mulderig"
+      },
+      {
+        "role": "Management",
+        "name": "Rick Sales"
+      },
+      {
+        "role": "Management",
+        "name": "The R.S.E. Group"
+      },
+      {
+        "role": "Mastered By",
+        "name": "Brian Lucey"
+      },
+      {
+        "role": "Mixed By",
+        "name": "Andy Wallace"
+      },
+      {
+        "role": "Performer",
+        "name": "Group Of Nameless Ghouls"
+      },
+      {
+        "role": "Performer",
+        "name": "Papa Emeritus III"
+      },
+      {
+        "role": "Photography By",
+        "name": "Mikael P. Eriksson"
+      },
+      {
+        "role": "Producer",
+        "name": "Klas Åhlund"
+      },
+      {
+        "role": "Sleeve [Artwork]",
+        "name": "Zbigniew Bielak"
+      },
+      {
+        "role": "Vocals [Uncredited]",
+        "name": "Papa Emeritus III"
+      }
+    ],
+    "identifiers": [
+      {
+        "type": "Matrix / Runout",
+        "description": "Side A",
+        "value": "A-SIDE: 00602547330567 133456E1/A"
+      },
+      {
+        "type": "Matrix / Runout",
+        "description": "Side B",
+        "value": "B-SIDE: 00602547330567 133456E2/B"
+      },
+      {
+        "type": "Barcode",
+        "description": null,
+        "value": "602547330567"
+      }
+    ],
+    "notes": "Scandinavian Version in clear green wax.\r\nLimited to 2000 copies worldwide, glossy gate fold sleeve, printed inner sleeve with lyrics and photo (Papa Emeritus III photo), 16 pages booklet 12\"x12\" glued to gate fold.\r\n\r\nMade in E.U.",
+    "images": [
+      {
+        "file": "7380603-1.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "file": "7380603-2.jpg",
+        "width": 600,
+        "height": 596
+      },
+      {
+        "file": "7380603-3.jpg",
+        "width": 600,
+        "height": 595
+      },
+      {
+        "file": "7380603-4.jpg",
+        "width": 600,
+        "height": 594
+      },
+      {
+        "file": "7380603-5.jpg",
+        "width": 521,
+        "height": 600
+      },
+      {
+        "file": "7380603-6.jpg",
+        "width": 500,
+        "height": 500
+      }
+    ],
+    "dateAdded": "2026-11-14T03:33:36-08:00"
+  },
+  {
     "id": 30265358,
     "slug": "intervals-the-shape-of-colour",
     "title": "The Shape of Colour",

@@ -10774,6 +10774,7 @@
     "formatDescriptions": [
       "LP",
       "Album",
+      "Deluxe Edition",
       "Reissue"
     ],
     "isPlainLP": true,
@@ -10913,7 +10914,7 @@
         "value": "093624816249 D Trutone NY Carl 7-26 322789E4 02664041 2653816"
       }
     ],
-    "notes": "20th Anniversary Deluxe Edition. Includes six bonus tracks: three rare B-sides and three live recordings from The Black Parade World Tour (2007), previously unreleased on physical formats.\nPressed on Baby Pink vinyl. Gatefold sleeve with removable O-card, new art insert and two printed inner sleeves.\nHype sticker on shrink-wrap identifies this as a limited edition for independent retailers.",
+    "notes": "20th Anniversary Deluxe Edition. Includes six bonus tracks: three rare B-sides and three live recordings from The Black Parade World Tour (2007), previously unreleased on physical formats. The song \"Someone Out There Loves You,\" long referred to by MCR fans as \"Stay,\" was performed on the tour but has never been officially recorded before.\nPressed on Baby Pink vinyl. Gatefold sleeve with removable O-card, new art insert and two printed inner sleeves.\nHype sticker on shrink-wrap identifies this as a limited edition for independent retailers.",
     "images": [
       {
         "file": "38806026-1.jpg",
@@ -10968,25 +10969,45 @@
       {
         "file": "38806026-11.jpg",
         "width": 600,
-        "height": 596
+        "height": 587
       },
       {
         "file": "38806026-12.jpg",
         "width": 600,
-        "height": 600
+        "height": 596
       },
       {
         "file": "38806026-13.jpg",
         "width": 600,
-        "height": 588
+        "height": 593
       },
       {
         "file": "38806026-14.jpg",
-        "width": 590,
+        "width": 600,
         "height": 600
       },
       {
         "file": "38806026-15.jpg",
+        "width": 600,
+        "height": 597
+      },
+      {
+        "file": "38806026-16.jpg",
+        "width": 600,
+        "height": 588
+      },
+      {
+        "file": "38806026-17.jpg",
+        "width": 600,
+        "height": 595
+      },
+      {
+        "file": "38806026-18.jpg",
+        "width": 590,
+        "height": 600
+      },
+      {
+        "file": "38806026-19.jpg",
         "width": 301,
         "height": 600
       }
