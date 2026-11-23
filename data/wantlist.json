@@ -2528,6 +2528,7 @@
       "Album",
       "Limited Edition",
       "Reissue",
+      "Unofficial Release",
       "Stereo"
     ],
     "isPlainLP": true,
@@ -2554,12 +2555,12 @@
       },
       {
         "position": "B2",
-        "title": "Kathy'S Waltz",
+        "title": "Kathy's Waltz",
         "duration": "4:45"
       },
       {
         "position": "B3",
-        "title": "Everybody'S Jumpin'",
+        "title": "Everybody's Jumpin'",
         "duration": "4:24"
       },
       {
