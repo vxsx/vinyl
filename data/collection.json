@@ -1909,16 +1909,6 @@
       },
       {
         "type": "Matrix / Runout",
-        "description": "Runout side A, variant 6",
-        "value": "Vacant Use"
-      },
-      {
-        "type": "Matrix / Runout",
-        "description": "Runout side B, variant 6",
-        "value": "Vacant Use"
-      },
-      {
-        "type": "Matrix / Runout",
         "description": "Runout side A, variant 7",
         "value": "CN 2002 A//4∇420 04 1 4 25"
       },
