@@ -1549,15 +1549,14 @@
     "label": "Sony Music",
     "catno": "19439804611",
     "country": "Europe",
-    "pressedYear": null,
+    "pressedYear": 2026,
     "originalYear": 2020,
     "isOriginalPressing": false,
     "decade": "2020s",
     "recordedDecade": null,
     "formatDescriptions": [
       "LP",
-      "Reissue",
-      "Repress"
+      "Reissue"
     ],
     "isPlainLP": true,
     "tracklist": [
@@ -1611,7 +1610,12 @@
       "A",
       "B"
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "Lacquer Cut By",
+        "name": "Natalie Bibby"
+      }
+    ],
     "identifiers": [
       {
         "type": "Barcode",
@@ -2587,6 +2591,11 @@
         "file": "37101378-1.jpg",
         "width": 600,
         "height": 579
+      },
+      {
+        "file": "37101378-2.jpg",
+        "width": 600,
+        "height": 592
       }
     ],
     "dateAdded": "2026-09-03T09:17:15-07:00"
